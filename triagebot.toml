@@ -50,3 +50,9 @@ type = "merge-queue"
 [lock]
 
 [undraft-comment]
+
+[autocomment.foo-config]
+comment = """
+This is a comment.
+"""
+trigger_labels = ["autocomment"]
